@@ -1,0 +1,121 @@
+AuditID,AuditBucket,PredictedFamilyCode,PredictedFamilyLabel,Taxonomy_Macro,Cluster_ID,Channel,Phase,VideoID,Title,SentenceIndex,StartSec,ClipStartSec,ClipEndSec,MatchedKeywords,TranscriptionOK,KeywordPreserved
+STT-001,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 4,42kt7F4mJtE,"신진서 변상일 강동윤 8강진출 ""박정환"" 오늘도 반집승부!! [제2회 란커배 16강전] 강동윤VS커제 신진서VS장타오 박정환VS셰커 4.27 오후3시30분 한국5명출전",501,2121.3,2119.3,2129.3,인공지능,1,1
+STT-002,ai_reference,T3,AI Citation,T3_AI_Ref,0,BadukTV,Phase 4,cRuQOzJ27QE,2025/02/26: ⭐초대 왕좌의 게임⭐🇰🇷 신진서 vs 왕싱하오 🇨🇳ㅣ제1회 난양배 월드바둑마스터스 결승 3번기 1국 #노담수,1174,7087.56,7085.56,7095.56,인공지능,1,1
+STT-003,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 3,4RB5wdE-umI,1억2천 단판승부 변상일VS양딩신 TWT배 결승최종국 12월27일 LIVE 이현욱TV,857,3435.94,3433.94,3443.94,인공지능,1,1
+STT-004,ai_reference,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,jk3mj8QaXCQ,[박정환vs양딩신  원성진vs커제] K바둑 LIVE - 제25회 LG배 조선일보기왕전 8강,1824,12346.06,12344.06,12354.06,카타고,1,1
+STT-005,ai_reference,T3,AI Citation,T3_AI_Ref,0,BadukTV,Phase 3,8gn_e8oDvLo,(최정 vs 김혜민) 제25기 하림배 프로여자국수전 결승 3번기 2국,122,1726.76,1724.76,1734.76,인공지능,1,1
+STT-006,ai_reference,T1,Human Commentary,T1_General,-1,LeeHyunWookTV,Phase 3,4RB5wdE-umI,1억2천 단판승부 변상일VS양딩신 TWT배 결승최종국 12월27일 LIVE 이현욱TV,444,1917.68,1915.68,1925.68,카타고,1,1
+STT-007,ai_reference,T1,Human Commentary,T1_General,40,BadukTV,Phase 4,zB21fU6ALww,2024/02/23 : ⭐️2024년 2월 23일  새 역사가 쓰이다⭐️ 신진서 vs 구쯔하오ㅣ제25회 농심신라면배 세계바둑최강전 최종라운드 최종국,619,3846.52,3844.52,3854.52,인공지능,1,1
+STT-008,ai_reference,T3,AI Citation,T3_AI_Ref,0,BadukTV,Phase 4,yzOjQMI93Ig,2025/11/25: 김은지 vs 오정아ㅣ제9회 해성 여자기성전 결승 3번기 2국,1248,7099.86,7097.86,7107.86,인공지능,1,1
+STT-009,ai_reference,T3,AI Citation,T3_AI_Ref,0,KBaduk,Phase 3,WNEsqP3Oa5o,양신 화이팅! [신진서vs미위팅  신민준vs딩하오] LIVE 2020 중국갑조리그 4R,1709,11893.18,11891.18,11901.18,인공지능,1,1
+STT-010,ai_reference,T3,AI Citation,T3_AI_Ref,0,BadukTV,Phase 3,XhTZoNi2Y44,(신진서 vs 셰얼하오) 2020삼성화재배 월드바둑마스터스 준결승,1441,8306.9,8304.9,8314.9,인공지능,1,1
+STT-011,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 4,BlnKtzAtGpA,"우승5억 11월24일 오후2시 LIVE 한국 마지막 자존심 ""농심배"" 6연패 도전!!  [2025 농심신라면배 본선8국] 안성준VS양카이원 #농심신라면배#부산",971,6872.1,6870.1,6880.1,인공지능,1,1
+STT-012,ai_reference,T1,Human Commentary,T1_General,-1,BadukTV,Phase 3,kXX3L_hAMuc,(신진서 vs 박정환) 아름다운 보물섬 남해 슈퍼매치 5국,395,2774.9,2772.9,2782.9,카타고,1,1
+STT-013,ai_reference,T1,Human Commentary,T1_General,-1,BadukTV,Phase 3,8p4FFjP0Ioc,(신진서 vs 롄샤오 / 신민준 vs 이치리키료) 2020삼성화재배 월드바둑마스터스 16강,522,3006.46,3004.46,3014.46,카타고,1,1
+STT-014,ai_reference,T1,Human Commentary,T1_General,-1,KBaduk,Phase 3,mwhySe_I80o,[박정환vs판팅위  나현vs미위팅] LIVE 2020 중국갑조리그 12R,612,4275.2,4273.2,4283.2,카타고,1,1
+STT-015,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 4,91RJL6U7EOY,"커제 의 잘못이 아니다!! ""신진서"" 만났을뿐..... [25회 농심신라면배 세계바둑최강전] 신진서VS커제  2.21 오후2시 LIVE #신진서#커제#딩하오#구쯔하오",1356,6725.78,6723.78,6733.78,인공지능,1,1
+STT-016,ai_reference,T3,AI Citation,T3_AI_Ref,0,ProYeonwoo,Phase 4,vGcbqxg-Cho,LIVE🔴[결승 1국] 최정 VS 김은지 닥터지 여자최고기사결정전,685,3110.5,3108.5,3118.5,인공지능,1,1
+STT-017,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 4,91RJL6U7EOY,"커제 의 잘못이 아니다!! ""신진서"" 만났을뿐..... [25회 농심신라면배 세계바둑최강전] 신진서VS커제  2.21 오후2시 LIVE #신진서#커제#딩하오#구쯔하오",1668,8395.58,8393.58,8403.58,인공지능,1,1
+STT-018,ai_reference,T3,AI Citation,T3_AI_Ref,0,KBaduk,Phase 4,Yf-Ba8Vht38,[신민준 vs 커제] 제25회 LG배 결승 최종국 - K바둑 라이브,2047,13790.28,13788.28,13798.28,인공지능,1,1
+STT-019,ai_reference,T2,AI Metrics,T2_Quant,17,LeeHyunWookTV,Phase 3,ce4shmi_SlY,변상일 물러날곳이 없다 우승상금 1억2천 TWT배 결승2국 VS양딩신 12.26 LIVE,959,4510.5,4508.5,4518.5,인공지능,1,1
+STT-020,ai_reference,T3,AI Citation,T3_AI_Ref,0,BadukTV,Phase 4,tRUrELLsVvU,🇰🇷 2023/08/15 : 강민서 vs 최민서 / 채현기 vs 이우주ㅣ제7회 해성 여자기성전 아마선발전 결승,1509,8252.5,8250.5,8260.5,인공지능,1,1
+STT-021,ai_reference,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,NaNN6yWpKCE,[신진서VS커제  변상일VS자오천위] 제25회 LG배 조선일보기왕전 16강,2219,17545.84,17543.84,17553.84,카타고,1,1
+STT-022,ai_reference,T1,Human Commentary,T1_General,-1,LeeHyunWookTV,Phase 3,kg6kGj4NYJI,오늘은 편파방송입니다^^ 김혜민VS김은지 오청원배 선발전9.16 LIVE,87,404.2,402.2,412.2,카타고,1,1
+STT-023,ai_reference,T3,AI Citation,T3_AI_Ref,0,LeeHyunWookTV,Phase 4,0GYtiN3OgjM,"[6/23/LIVE] ""단판 2억"" 32세 ""박정환"" 오늘 메이져 우승 대기록 세운다!! [15기 춘란배 세계프로바둑선수권대회 결승3번기 최종국] #박정환#양카이원#춘란배#우승2억",530,2192.64,2190.64,2200.64,인공지능,1,1
+STT-024,ai_reference,T3,AI Citation,T3_AI_Ref,0,ProYeonwoo,Phase 4,HCBdi0bDA5M,LIVE🔴신진서 VS 당이페이 결승가자 신진서! 쏘팔코사놀배 본선 9라운드,1821,8094.68,8092.68,8102.68,인공지능,1,1
+STT-025,ai_reference,T1,Human Commentary,T1_General,-1,LeeHyunWookTV,Phase 4,ll-JMH6tD3Y,신진서의 위대한도전 춘란배4강전 VS롄샤오 1.20 LIVE,699,3323.24,3321.24,3331.24,카타고,1,1
+STT-026,ai_reference,T4,Negotiation and Friction,T4_Eval_Conflict,1,LeeHyunWookTV,Phase 3,_pwTVdzxe-c,우승상금 1억 [한큐 인기기사 쟁패전] 원성진VS커제 오후2시 LIVE 10.23,326,1454.38,1452.38,1462.38,인공지능,1,1
+STT-027,ai_reference,T1,Human Commentary,T1_General,-1,KBaduk,Phase 3,VQ9uclodZeY,[신진서vs탕웨이싱  박정환vs리웨이칭] LIVE 2020 중국갑조리그 11R,721,3826.46,3824.46,3834.46,인공지능,1,1
+STT-028,ai_reference,T1,Human Commentary,T1_General,-1,KBaduk,Phase 3,4y5P_Wl6u_8,[이창호vs최정] 이창호 유창혁 vs 여걸 SIX 이유있는 대결,1954,9236.28,9234.28,9244.28,카타고,1,1
+STT-029,ai_reference,T1,Human Commentary,T1_General,-1,KBaduk,Phase 3,GPHwUI6GqRU,신진서 화이팅!! [신진서vs구쯔하오] LIVE 제9회 응씨배 8강,667,3937.44,3935.44,3945.44,카타고,1,1
+STT-030,ai_reference,T1,Human Commentary,T1_General,-1,KBaduk,Phase 3,4y5P_Wl6u_8,[이창호vs최정] 이창호 유창혁 vs 여걸 SIX 이유있는 대결,743,3709.72,3707.72,3717.72,카타고,1,1
+STT-031,ai_reference,T1,Human Commentary,T1_General,51,LeeHyunWookTV,Phase 3,rEt7H1zBG-8,#바둑#세계바둑챔피온 2020 최고의 빅매치 신진서VS커제 LG배16강 6.8 LIVE,469,1717.12,1715.12,1725.12,카타고,1,1
+STT-032,ai_reference,T1,Human Commentary,T1_General,-1,ProYeonwoo,Phase 3,KdkXf3jma1U,[쇼미더바둑] 속초 은둔고수+접바둑의 신 카타고에게 도전,920,3803.04,3801.04,3811.04,카타고,1,1
+STT-033,ai_reference,T1,Human Commentary,T1_General,26,BadukTV,Phase 3,kXX3L_hAMuc,(신진서 vs 박정환) 아름다운 보물섬 남해 슈퍼매치 5국,834,6302.68,6300.68,6310.68,카타고,1,1
+STT-034,ai_reference,T4,Negotiation and Friction,T4_Eval_Conflict,44,KBaduk,Phase 3,w-g4DcRVHac,[신진서vs커제] K바둑 LIVE - 2020 삼성화재배 월드바둑마스터스 결승2국,239,1586.68,1584.68,1594.68,카타고,1,1
+STT-035,ai_reference,T4,Negotiation and Friction,T4_Eval_Conflict,1,LeeHyunWookTV,Phase 4,s1aI27H16lg,"[LIVE/2/21] ""신진서"" 불멸의 기록 18연승에 도전한다! ""단판 5억빵"" 상대는 중국1위 ""딩하오""   [26회 농심신라면배 최종국] 신진서VS딩하오 오후3시 #신진서",1277,7843.0,7841.0,7851.0,인공지능,1,1
+STT-036,ai_reference,T1,Human Commentary,T1_General,11,KBaduk,Phase 3,hpG0Xb6n8bM,빅매치 재대결 성사!  [박정환vs커제/신진서vs스웨] LIVE 2020 중국갑조리그 5R,1362,10143.74,10141.74,10151.74,카타고,1,1
+STT-037,ai_reference,T1,Human Commentary,T1_General,-1,BadukTV,Phase 4,1zZjvPzKedM,2025/02/28: 🇰🇷 신진서 vs 왕싱하오 🇨🇳ㅣ제1회 난양배 월드바둑마스터스 결승 3번기 2국,187,1205.08,1203.08,1213.08,인공지능,1,1
+STT-038,ai_reference,T1,Human Commentary,T1_General,-1,LeeHyunWookTV,Phase 3,8k2fdjSK-0E,11년만의 절친대결 이창호VS김영삼 삼성화재배 3회전  LIVE 9.1,146,804.48,802.48,812.48,카타고,1,1
+STT-039,ai_reference,T1,Human Commentary,T1_General,2,BadukTV,Phase 4,DX85NyZNDMk,2025/11/11: 신진서 vs 랴오위안허 / 이지현 vs 딩하오 l 2025 삼성화재배 월드바둑마스터스 16강 #DAY3,1161,8271.18,8269.18,8279.18,인공지능,1,1
+STT-040,ai_reference,T1,Human Commentary,T1_General,3,BadukTV,Phase 4,JSNZgaNroKM,2025/06/23: ⭐️최종국⭐️ 박정환 vs 양카이원ㅣ제15회 춘란배 세계바둑선수권 결승 최종국,1855,13987.18,13985.18,13995.18,인공지능,1,1
+STT-041,metric_language,T1,Human Commentary,T1_General,-1,LeeHyunWookTV,Phase 4,pGGt8MVZ8R8,"9월11일(목) 오후1시 [LIVE] ""신진서"" 오늘은 반드시 이겨야한다!!! [1회 쏘팔코사놀 세계최고기사 결정전 결승2국] 신진서VS투샤오위 #우승2억",77,442.0,440.0,450.0,반집,1,1
+STT-042,metric_language,T1,Human Commentary,T1_General,9,LeeHyunWookTV,Phase 4,PHFue2nNYC8,"[LIVE/12/13] 벼랑끝에 몰린 ""스미레"" [29기 하림배 여자국수전 결승3번기 2국] 스미레VS김채영 오후1시 #스미레#조승아#김채영",1179,6819.28,6817.28,6827.28,%,0,1
+STT-043,metric_language,T1,Human Commentary,T1_General,11,LeeHyunWookTV,Phase 4,s1aI27H16lg,"[LIVE/2/21] ""신진서"" 불멸의 기록 18연승에 도전한다! ""단판 5억빵"" 상대는 중국1위 ""딩하오""   [26회 농심신라면배 최종국] 신진서VS딩하오 오후3시 #신진서",2470,14431.14,14429.14,14439.14,반집,1,1
+STT-044,metric_language,T1,Human Commentary,T1_General,61,KBaduk,Phase 4,li7Ykug7r_U,[박정환(1승)vs양카이원(1승)] 제15회 춘란배 세계바둑선수권대회 | 결승 최종국,2009,13233.72,13231.72,13241.72,집차,1,1
+STT-045,metric_language,T1,Human Commentary,T1_General,9,KBaduk,Phase 4,VJbF0UtABoU,[최 정 '1' vs '1' 김은지] 2025 Dr.G 여자최고기사결정전 | 결승 3번기 최종국,1736,9236.82,9234.82,9244.82,반집,1,1
+STT-046,metric_language,T2,AI Metrics,T2_Quant,15,KBaduk,Phase 3,zGWvJ9UxBek,[K바둑 LIVE] 제10회 궁륭산병성배 결승 최정vs저우홍위,2189,12762.56,12760.56,12770.56,%,1,1
+STT-047,metric_language,T1,Human Commentary,T1_General,6,ProYeonwoo,Phase 4,V8MlDNiIlDQ,LIVE🔴난양배 결승2국 신진서 VS 왕싱하오ㅣ오늘만 이기면 우승이다!,16,113.2,111.2,121.2,%; 승률,1,1
+STT-048,metric_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,Zz-SB31y43w,[박정환vs퉁멍청  강동윤vs스웨] LIVE 2020 중국갑조리그 8R,1102,6552.44,6550.44,6560.44,승률,1,1
+STT-049,metric_language,T1,Human Commentary,T1_General,41,LeeHyunWookTV,Phase 3,kg6kGj4NYJI,오늘은 편파방송입니다^^ 김혜민VS김은지 오청원배 선발전9.16 LIVE,135,653.9,651.9,661.9,승률,1,1
+STT-050,metric_language,T1,Human Commentary,T1_General,-1,ProYeonwoo,Phase 3,uDFzVPMIAC0,2019 중국갑조바둑리그 7R 생중계 프로연우 proyeonwoo,84,512.84,510.84,520.84,%,1,1
+STT-051,metric_language,T1,Human Commentary,T1_General,32,LeeHyunWookTV,Phase 4,ucjGSIRYUg4,"[LIVE/8/3] 중국 여자 1위 2004년생 ""탕자원"" 한국 신예최강 2008년생 ""조상연"" 누가 이길까??? [2025 타이젬 타임매치 준결승] 탕자원VS조상연 저녁9시",441,1777.6,1775.6,1785.6,반집,1,1
+STT-052,metric_language,T1,Human Commentary,T1_General,52,KBaduk,Phase 4,Pr_4nJQa6r0,[신진서(5승)vs구쯔하오] 제25회 농심신라면배 세계바둑최강전 본선 최종국,922,5326.0,5324.0,5334.0,%,1,1
+STT-053,metric_language,T1,Human Commentary,T1_General,11,LeeHyunWookTV,Phase 4,Azn879t8yH0,"신진서 ""구쯔하오"" 또 만났다!! 20번째 대결!!  [제1회 난양배 월드바둑마스터즈 8강전] 신진서VS구쯔하오+변상일VS당이페이 11월5일 오후12시30분 LIVE #바둑의날",545,2664.0,2662.0,2672.0,승률,1,1
+STT-054,metric_language,T1,Human Commentary,T1_General,61,ProYeonwoo,Phase 4,ufL4o6O_gFQ,LIVE🔴신진서 VS 랴오위안허 [삼성화재배 월드바둑마스터스 16강],2020,9462.72,9460.72,9470.72,반집,1,1
+STT-055,metric_language,T1,Human Commentary,T1_General,41,ProYeonwoo,Phase 3,ZAPI1KVJGVw,[쇼미더바둑] 인공지능이랑 똑같이 두는 날까지+MBTI 검사,1038,4858.96,4856.96,4866.96,승률,1,1
+STT-056,metric_language,T1,Human Commentary,T1_General,9,KBaduk,Phase 4,Yf-Ba8Vht38,[신민준 vs 커제] 제25회 LG배 결승 최종국 - K바둑 라이브,1710,11752.76,11750.76,11760.76,집차,1,1
+STT-057,metric_language,T1,Human Commentary,T1_General,41,LeeHyunWookTV,Phase 4,cReSg-5NQ5Q,최정 김은지 오유진 출전!! [항저우 아시안게임 여자 바둑단체전 결승] 한국VS중국 오전10시30분 LIVE 10.3,2029,7892.8,7890.8,7900.8,반집,1,1
+STT-058,metric_language,T2,AI Metrics,T2_Quant,15,ProYeonwoo,Phase 4,CBnilkhPdoo,LIVE🔴신진서 VS 투샤오위 쏘팔코사놀배 세계최고기사결정전 4라운드 신진서 26연승 도전!,1185,5080.1,5078.1,5088.1,%,1,1
+STT-059,metric_language,T2,AI Metrics,T2_Quant,15,KBaduk,Phase 3,z--PQOyNW-M,[박정환vs셰얼하오  신진서vs랴오위안허] K바둑 LIVE - 2020 삼성화재배 월드바둑마스터스 32강,970,7230.18,7228.18,7238.18,%,1,1
+STT-060,metric_language,T2,AI Metrics,T2_Quant,15,LeeHyunWookTV,Phase 4,1_ES6z5xZkM,1억2천 단판승부!! [안보면 후회합니다] TWT배 결승 최종국 신진서VS왕싱하오 1.4 12:30 LIVE,548,2408.0,2406.0,2416.0,%,1,1
+STT-061,metric_language,T1,Human Commentary,T1_General,32,BadukTV,Phase 3,RtSn7PeYjKM,(최정 vs 김혜민) 제25기 하림배 프로여자국수전 결승 3번기 1국,208,1627.52,1625.52,1635.52,승률,1,1
+STT-062,metric_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,ksl8moO_odc,2025/02/19: 안관욱 vs 안재성 (A)ㅣ제1회 블리츠자산운용 시니어 세계 바둑 오픈 24강 2경기,882,4688.0,4686.0,4696.0,%,1,1
+STT-063,metric_language,T1,Human Commentary,T1_General,9,KBaduk,Phase 3,7HFlvM_PxhM,[박정환vs판팅위/신진서vs쉬자양] 2020 중국갑조리그 포스트시즌 3R - K바둑 생중계,3101,16645.24,16643.24,16653.24,반집,1,1
+STT-064,metric_language,T2,AI Metrics,T2_Quant,15,KBaduk,Phase 4,VcQLG8RD9Mo,[신진서vs랴오위안허  이지현vs딩하오] 2025 삼성화재배 월드바둑마스터스 | 16강 2일차,979,5337.52,5335.52,5345.52,%,1,1
+STT-065,metric_language,T1,Human Commentary,T1_General,52,BadukTV,Phase 4,DXMgTjXx-G8,#최종국 (최 정 vs 위즈잉) 제4회 오청원배 세계여자바둑선수권 결승 최종국,203,1638.04,1636.04,1646.04,%,1,1
+STT-066,metric_language,T2,AI Metrics,T2_Quant,15,ProYeonwoo,Phase 4,Ih5nPlR1Y0Y,LIVE🔴 최정 VS 우에노리사 센코컵 결승ㅣ우승까지 단 한 판!,1951,8552.3,8550.3,8560.3,%; 승률,1,1
+STT-067,metric_language,T1,Human Commentary,T1_General,11,ProYeonwoo,Phase 4,vGcbqxg-Cho,LIVE🔴[결승 1국] 최정 VS 김은지 닥터지 여자최고기사결정전,580,2589.7,2587.7,2597.7,승률,1,1
+STT-068,metric_language,T1,Human Commentary,T1_General,2,LeeHyunWookTV,Phase 4,FHz4oyeGFfg,신진서 중국 올킬 도전판! 마지막 5억짜리 단판승부!!  [25회 농심 신라면배 세계 바둑최강전 최종국] 신진서VS구쯔하오  2.23 오후2시 LIVE #5억빵#신진서#구쯔하오,2504,15194.28,15192.28,15202.28,%,1,1
+STT-069,metric_language,T1,Human Commentary,T1_General,41,ProYeonwoo,Phase 4,v-qGTHXkfvc,LIVE🔴 삼성화재배 본선을 향하여! 최정 VS 저우홍위ㅣ김은지 VS 위즈잉,95,525.12,523.12,533.12,포인트,1,1
+STT-070,metric_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,brIz3fg2miY,2022/11/04: 최정 vs 변상일ㅣ2022 삼성화재배 월드바둑마스터스 준결승,636,5919.38,5917.38,5927.38,포인트,1,1
+STT-071,metric_language,T1,Human Commentary,T1_General,36,ProYeonwoo,Phase 4,dNhc5gIH6qo,LIVE🔴[결승3국] 최정 VS 김은지 닥터지 여자최고기사결정전,787,4728.0,4726.0,4736.0,반집,1,1
+STT-072,metric_language,T1,Human Commentary,T1_General,41,LeeHyunWookTV,Phase 3,XWAUxFNoHqo,12월30일 라이브 크라운 해태배 문민종VS금지우+박정환VS변상일 국대리그,109,758.2,756.2,766.2,%,1,1
+STT-073,metric_language,T2,AI Metrics,T2_Quant,15,LeeHyunWookTV,Phase 4,9nRbQuGLd9Q,[LIVE/12/16] 한밤의 라이브 신진서VS투샤오위,260,888.0,886.0,896.0,%,1,1
+STT-074,metric_language,T2,AI Metrics,T2_Quant,17,LeeHyunWookTV,Phase 3,hl89aPKufV8,2020 농심배 세계바둑최강전 신민준VS시바노 도라마루,1711,8773.6,8771.6,8781.6,집차,1,1
+STT-075,metric_language,T2,AI Metrics,T2_Quant,15,BadukTV,Phase 4,e06hYOIb8Ic,2023/06/17 :  🇰🇷신진서 vs 구쯔하오🇨🇳 | 제1회 취저우 란커배 세계바둑오픈전 결승 최종국,1616,10942.22,10940.22,10950.22,%,1,1
+STT-076,metric_language,T2,AI Metrics,T2_Quant,13,KBaduk,Phase 4,oa7J1BEhQ2w,[신진서vs양딩신] 제26회 LG배 조선일보 기왕전 결승 3번기 1국,2097,19798.24,19796.24,19806.24,승률,1,1
+STT-077,metric_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 3,fWzQsAXNgs4,2022/12/12: ⭐이벤트 마감⭐ 김윤영 vs 김은지 | 제6회 해성 여자기성전 준결승,113,539.02,537.02,547.02,승률,1,1
+STT-078,metric_language,T1,Human Commentary,T1_General,41,ProYeonwoo,Phase 4,dNhc5gIH6qo,LIVE🔴[결승3국] 최정 VS 김은지 닥터지 여자최고기사결정전,2050,10799.04,10797.04,10807.04,포인트,1,1
+STT-079,metric_language,T1,Human Commentary,T1_General,11,KBaduk,Phase 3,ngBw22HciSs,감동 스토리 농심배 시리즈!  [박정환vs커제] LIVE 2020 농심신라면배 세계바둑 최강전 최종국,1647,11026.7,11024.7,11034.7,반집,1,1
+STT-080,metric_language,T1,Human Commentary,T1_General,11,ProYeonwoo,Phase 4,V8MlDNiIlDQ,LIVE🔴난양배 결승2국 신진서 VS 왕싱하오ㅣ오늘만 이기면 우승이다!,159,818.28,816.28,826.28,포인트,1,1
+STT-081,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,z--PQOyNW-M,[박정환vs셰얼하오  신진서vs랴오위안허] K바둑 LIVE - 2020 삼성화재배 월드바둑마스터스 32강,2452,16935.24,16933.24,16943.24,그래프,1,1
+STT-082,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,mwhySe_I80o,[박정환vs판팅위  나현vs미위팅] LIVE 2020 중국갑조리그 12R,441,3202.2,3200.2,3210.2,그래프,1,1
+STT-083,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,Zz-SB31y43w,[박정환vs퉁멍청  강동윤vs스웨] LIVE 2020 중국갑조리그 8R,1310,7992.44,7990.44,8000.44,그래프,1,1
+STT-084,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 4,jhAM1YSIYVU,[최 정vs안국현] 제30회 LG배 조선일보 기왕전 | 16강,2202,14505.18,14503.18,14513.18,그래프,1,1
+STT-085,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,ngBw22HciSs,감동 스토리 농심배 시리즈!  [박정환vs커제] LIVE 2020 농심신라면배 세계바둑 최강전 최종국,747,4745.86,4743.86,4753.86,그래프,1,1
+STT-086,graph_language,T1,Human Commentary,T1_General,9,KBaduk,Phase 4,Gqm0FbITaIg,[박정환vs딩하오] 2023 삼성화재배 월드바둑마스터스 준결승,352,2684.56,2682.56,2692.56,그래프,1,1
+STT-087,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 3,VQ9uclodZeY,[신진서vs탕웨이싱  박정환vs리웨이칭] LIVE 2020 중국갑조리그 11R,2250,12528.18,12526.18,12536.18,그래프,1,1
+STT-088,graph_language,T1,Human Commentary,T1_General,11,KBaduk,Phase 4,9lvci9WmozY,[신진서vs커제] 제26회 LG배 조선일보 기왕전 준결승,1260,7703.88,7701.88,7711.88,그래프,1,1
+STT-089,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,LeeHyunWookTV,Phase 4,cReSg-5NQ5Q,최정 김은지 오유진 출전!! [항저우 아시안게임 여자 바둑단체전 결승] 한국VS중국 오전10시30분 LIVE 10.3,489,2007.0,2005.0,2015.0,그래프,1,1
+STT-090,graph_language,T2,AI Metrics,T2_Quant,13,KBaduk,Phase 3,dCBZZNHWOvs,[신진서vs셰얼하오/커제vs양딩신] K바둑 LIVE - 2020 삼성화재배 월드바둑마스터스 4강,1011,6686.86,6684.86,6694.86,그래프,1,1
+STT-091,graph_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,1yF-ZPPeyjs,2025/11/03: 김은지 vs 김주아ㅣ제9회 해성 여자기성전 8강 1경기,220,978.56,976.56,986.56,그래프,1,1
+STT-092,graph_language,T2,AI Metrics,T2_Quant,13,BadukTV,Phase 4,Bjc_jlc5vgY,2025/03/05: 🇨🇳 루이나이웨이 vs 류시훈 🇯🇵ㅣ제1회 블리츠자산운용 시니어 세계 바둑 오픈 16강,353,1913.64,1911.64,1921.64,그래프,1,1
+STT-093,graph_language,T1,Human Commentary,T1_General,6,KBaduk,Phase 3,dCBZZNHWOvs,[신진서vs셰얼하오/커제vs양딩신] K바둑 LIVE - 2020 삼성화재배 월드바둑마스터스 4강,2421,15810.78,15808.78,15818.78,그래프,1,1
+STT-094,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 4,qcZcWQdVED4,[박정환vs커제  신민준vs양딩신] 제26회 LG배 8강전,1544,11225.38,11223.38,11233.38,그래프,0,1
+STT-095,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 4,ZZc2qBjGcJg,[박정환vs롄샤오  구쯔하오vs쉬자양] 2023 삼성화재배 월드바둑마스터스 8강 1일차,1713,13003.32,13001.32,13011.32,그래프,1,1
+STT-096,graph_language,T1,Human Commentary,T1_General,9,BadukTV,Phase 3,XhTZoNi2Y44,(신진서 vs 셰얼하오) 2020삼성화재배 월드바둑마스터스 준결승,164,925.2,923.2,933.2,그래프,1,1
+STT-097,graph_language,T1,Human Commentary,T1_General,41,KBaduk,Phase 4,_kSuH7avzUU,[신진서(1승) vs 셰 커] 제9회 응씨배 세계프로바둑선수권 대회 결승 3번기 2국,472,3427.98,3425.98,3435.98,그래프,1,1
+STT-098,graph_language,T4,Negotiation and Friction,T4_Eval_Conflict,1,KBaduk,Phase 4,jhAM1YSIYVU,[최 정vs안국현] 제30회 LG배 조선일보 기왕전 | 16강,1783,11858.84,11856.84,11866.84,그래프,1,1
+STT-099,graph_language,T1,Human Commentary,T1_General,7,KBaduk,Phase 3,E7mChShqXSc,LG배 조선일보기왕전 준결승 [박정환vs신민준  변상일vs커제] K바둑 LIVE,892,6529.06,6527.06,6537.06,그래프,1,1
+STT-100,graph_language,T2,AI Metrics,T2_Quant,15,KBaduk,Phase 3,NaNN6yWpKCE,[신진서VS커제  변상일VS자오천위] 제25회 LG배 조선일보기왕전 16강,1730,13977.8,13975.8,13985.8,그래프,1,1
+STT-101,graph_language,T1,Human Commentary,T1_General,11,BadukTV,Phase 4,Bjc_jlc5vgY,2025/03/05: 🇨🇳 루이나이웨이 vs 류시훈 🇯🇵ㅣ제1회 블리츠자산운용 시니어 세계 바둑 오픈 16강,825,4097.42,4095.42,4105.42,그래프,1,1
+STT-102,graph_language,T1,Human Commentary,T1_General,9,LeeHyunWookTV,Phase 4,7TjBVvX_nuY,"[6/22/LIVE] 벼랑끝에 몰린 ""박정환"" 이대로 무너질순 없다!!  [15기 춘란배 세계프로바둑선수권대회 결승3번기 2국] 박정환VS양카이원 오전11시30분 #박정환#양카이원",1058,6244.7,6242.7,6252.7,그래프,1,1
+STT-103,graph_language,T1,Human Commentary,T1_General,7,KBaduk,Phase 4,VcQLG8RD9Mo,[신진서vs랴오위안허  이지현vs딩하오] 2025 삼성화재배 월드바둑마스터스 | 16강 2일차,948,5159.2,5157.2,5167.2,그래프,1,1
+STT-104,graph_language,T2,AI Metrics,T2_Quant,13,ProYeonwoo,Phase 4,bB94xJnKeVU,LIVE🔴신진서 VS 탄샤오 북해신역배 8강 한국 마지막 남은 신진서 준결승 가자!,173,1231.7,1229.7,1239.7,그래프,1,1
+STT-105,graph_language,T1,Human Commentary,T1_General,32,BadukTV,Phase 4,ly_SbyWXKtc,2024/12/24 : 권효진  이영신 vs 이다혜  이지현ㅣ제8회 해성 여자기성전 페어이벤트,2093,5853.44,5851.44,5861.44,그래프,1,1
+STT-106,graph_language,T2,AI Metrics,T2_Quant,17,LeeHyunWookTV,Phase 4,axeBn4-9Pbc,"[LIVE/5/21] ""쉬하오훙"" 대 착각 ""스미레"" 역전!!! [30회 LG배 세계기왕전 16강전] 오전10시 #LG배#스미레#쉬하오훙#신진서#박정환",474,2773.56,2771.56,2781.56,그래프,1,1
+STT-107,graph_language,T1,Human Commentary,T1_General,41,LeeHyunWookTV,Phase 4,KqNmbzZe52w,"12월4일 오후2시 [LIVE] ""오유진"" 어제는 중국1위 오늘은 일본1위 대결!!! [8회 오청원배 세계여자바둑오픈 8강전] 오유진VS우에노 아사미 #오유진#최정#김은지",1256,5855.02,5853.02,5863.02,그래프,1,1
+STT-108,graph_language,T1,Human Commentary,T1_General,54,LeeHyunWookTV,Phase 4,pGGt8MVZ8R8,"9월11일(목) 오후1시 [LIVE] ""신진서"" 오늘은 반드시 이겨야한다!!! [1회 쏘팔코사놀 세계최고기사 결정전 결승2국] 신진서VS투샤오위 #우승2억",1557,9884.04,9882.04,9892.04,그래프,1,1
+STT-109,graph_language,T2,AI Metrics,T2_Quant,15,LeeHyunWookTV,Phase 4,-z4u4Uppgew,"39세 ""원성진"" 13년만에 세계대회 우승도전!! 상대는 전 세계1위 ""커제""  [29회 LG배 조선일보 기왕전 준결승] 원성진VS커제 오전10시 LIVE 10.2. 원성진#커제",1020,5278.02,5276.02,5286.02,그래프,1,1
+STT-110,graph_language,T2,AI Metrics,T2_Quant,15,ProYeonwoo,Phase 4,vfLMuDRSB24,LIVE🔴농심배 16연승 신진서 VS 리쉬안하오ㅣ17연승의 신화 도전!,137,926.96,924.96,934.96,그래프,1,1
+STT-111,graph_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,kiwdCXGfC60,2024/10/15 : 강다정 vs 스미레ㅣ제8회 해성 여자기성전 16강 4경기,1916,8759.7,8757.7,8767.7,그래프,1,1
+STT-112,graph_language,T1,Human Commentary,T1_General,32,KBaduk,Phase 3,m-pQkpHPM1Q,[박정환vs양딩신  신진서vs구쯔하오] LIVE 2020 중국갑조리그 7R,913,8060.94,8058.94,8068.94,그래프,1,1
+STT-113,graph_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,z9jhWgskGqE,2025/10/15: 신진서 vs 당이페이ㅣ제3회 취저우 란커배 세계바둑오픈전 결승 최종국,1111,9217.3,9215.3,9225.3,그래프,1,1
+STT-114,graph_language,T1,Human Commentary,T1_General,6,KBaduk,Phase 4,qcZcWQdVED4,[박정환vs커제  신민준vs양딩신] 제26회 LG배 8강전,1101,8432.2,8430.2,8440.2,그래프,1,1
+STT-115,graph_language,T2,AI Metrics,T2_Quant,13,BadukTV,Phase 3,f7x3n4BS43Q,(신진서 vs 쉬자양 / 박정환 vs 판팅위) 2020 중국갑조리그 포스트시즌,1182,8051.62,8049.62,8059.62,그래프,1,1
+STT-116,graph_language,T1,Human Commentary,T1_General,41,BadukTV,Phase 4,cSqcGfeRGu8,2025/11/30: 고려아연 vs 영림프라임창호 l 2025-2026 KB국민은행 바둑리그 5R 4G,1148,5209.24,5207.24,5217.24,그래프,1,1
+STT-117,graph_language,T2,AI Metrics,T2_Quant,13,BadukTV,Phase 4,z9jhWgskGqE,2025/10/15: 신진서 vs 당이페이ㅣ제3회 취저우 란커배 세계바둑오픈전 결승 최종국,746,5834.06,5832.06,5842.06,그래프,1,1
+STT-118,graph_language,T1,Human Commentary,T1_General,2,KBaduk,Phase 3,8rdTCvVpAHU,제22회 농심배 본선 6국 [신민준vs구쯔하오] K바둑 LIVE,758,5452.68,5450.68,5460.68,그래프,1,1
+STT-119,graph_language,T1,Human Commentary,T1_General,32,KBaduk,Phase 3,m-pQkpHPM1Q,[박정환vs양딩신  신진서vs구쯔하오] LIVE 2020 중국갑조리그 7R,1559,11459.54,11457.54,11467.54,그래프,1,1
+STT-120,graph_language,T1,Human Commentary,T1_General,61,BadukTV,Phase 4,brIz3fg2miY,2022/11/04: 최정 vs 변상일ㅣ2022 삼성화재배 월드바둑마스터스 준결승,1217,10217.3,10215.3,10225.3,그래프,1,1

@@ -1,0 +1,161 @@
+{
+  "by_channel": [
+    {
+      "Channel": "BadukTV",
+      "field": "institutional",
+      "N": 972,
+      "bluespot": 8.5,
+      "winrate": 39.1,
+      "pointgap": 4.8,
+      "graph": 51.1
+    },
+    {
+      "Channel": "ChoHyeyeon",
+      "field": "creator",
+      "N": 189,
+      "bluespot": 13.2,
+      "winrate": 81.5,
+      "pointgap": 0.5,
+      "graph": 7.4
+    },
+    {
+      "Channel": "DongneBaduk",
+      "field": "creator",
+      "N": 602,
+      "bluespot": 21.4,
+      "winrate": 69.8,
+      "pointgap": 10.0,
+      "graph": 2.7
+    },
+    {
+      "Channel": "KBaduk",
+      "field": "institutional",
+      "N": 1563,
+      "bluespot": 12.8,
+      "winrate": 25.1,
+      "pointgap": 3.2,
+      "graph": 65.2
+    },
+    {
+      "Channel": "LeeHyunWookTV",
+      "field": "creator",
+      "N": 2164,
+      "bluespot": 11.3,
+      "winrate": 51.2,
+      "pointgap": 2.0,
+      "graph": 40.0
+    },
+    {
+      "Channel": "ProYeonwoo",
+      "field": "creator",
+      "N": 3150,
+      "bluespot": 23.3,
+      "winrate": 58.0,
+      "pointgap": 8.4,
+      "graph": 13.4
+    },
+    {
+      "Channel": "RyuSihunWorld",
+      "field": "creator",
+      "N": 146,
+      "bluespot": 11.6,
+      "winrate": 85.6,
+      "pointgap": 1.4,
+      "graph": 3.4
+    }
+  ],
+  "by_field": [
+    {
+      "field": "creator",
+      "N": 6251,
+      "bluespot": 18.4,
+      "winrate": 58.2,
+      "pointgap": 5.9,
+      "graph": 21.1
+    },
+    {
+      "field": "institutional",
+      "N": 2535,
+      "bluespot": 11.2,
+      "winrate": 30.5,
+      "pointgap": 3.8,
+      "graph": 59.8
+    }
+  ],
+  "gee_video_clustered": {
+    "bluespot": {
+      "coef": 0.5505489411135241,
+      "se": 0.18265755104037762,
+      "p_value": 0.002577390380002371,
+      "odds_ratio": 1.7342047329028993,
+      "ci_low": 1.2123251667654404,
+      "ci_high": 2.4807420798224658,
+      "n_clusters": 248
+    },
+    "winrate": {
+      "coef": 1.1020475797226397,
+      "se": 0.13727585612384913,
+      "p_value": 9.909208627294425e-16,
+      "odds_ratio": 3.010323595288275,
+      "ci_low": 2.3001788981621707,
+      "ci_high": 3.9397144959419674,
+      "n_clusters": 248
+    },
+    "pointgap": {
+      "coef": 0.16334234179533405,
+      "se": 0.18290773410321212,
+      "p_value": 0.37184038115659124,
+      "odds_ratio": 1.1774397075229774,
+      "ci_low": 0.8227056336716801,
+      "ci_high": 1.6851279584224357,
+      "n_clusters": 248
+    },
+    "graph": {
+      "coef": -1.5920339577533198,
+      "se": 0.14716850817193464,
+      "p_value": 2.8361707318169958e-27,
+      "odds_ratio": 0.20351125718779547,
+      "ci_low": 0.15251623436161654,
+      "ci_high": 0.27155687376832016,
+      "n_clusters": 248
+    }
+  },
+  "gee_channel_clustered": {
+    "bluespot": {
+      "coef": 0.4996589097857197,
+      "se": 0.2339081344717471,
+      "p_value": 0.03266856600499037,
+      "odds_ratio": 1.6481590039059184,
+      "ci_low": 1.0420594195454178,
+      "ci_high": 2.6067881074777373,
+      "n_clusters": 7
+    },
+    "winrate": {
+      "coef": 1.5386768757156546,
+      "se": 0.3552559156202406,
+      "p_value": 1.4831320961861551e-05,
+      "odds_ratio": 4.6584225195746995,
+      "ci_low": 2.3218755390837034,
+      "ci_high": 9.346280627705246,
+      "n_clusters": 7
+    },
+    "pointgap": {
+      "coef": 0.173350682984258,
+      "se": 0.4198648761022746,
+      "p_value": 0.6796999918679922,
+      "odds_ratio": 1.1892830933087104,
+      "ci_low": 0.5222627453373673,
+      "ci_high": 2.708204421351699,
+      "n_clusters": 7
+    },
+    "graph": {
+      "coef": -2.185184059510168,
+      "se": 0.5723250764737561,
+      "p_value": 0.00013449323855314898,
+      "odds_ratio": 0.11245703296286637,
+      "ci_low": 0.03662804008343133,
+      "ci_high": 0.34527056959653957,
+      "n_clusters": 7
+    }
+  }
+}
