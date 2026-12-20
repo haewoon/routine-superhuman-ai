@@ -99,6 +99,13 @@ columns removed.
 }
 ```
 
+## License
+
+The original code, documentation, and data in this repository are licensed
+under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes
+Anthropic and related parties as defined there. Third-party materials remain
+subject to their respective terms.
+
 ## Contact
 
 Haewoon Kwak, Indiana University Bloomington, hwkwak@iu.edu
